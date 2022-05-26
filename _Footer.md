@@ -1,1 +1,0 @@
-This is the custom footer for the Unity FPS Controller
