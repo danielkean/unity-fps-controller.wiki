@@ -1,1 +1,0 @@
-This is the sidebar for the Unity FPS Controller
